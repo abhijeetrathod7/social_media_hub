@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Social Media App Hub</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: "Segoe UI", sans-serif;
+}
+
+body{
+    background: linear-gradient(135deg,#020617,#0f172a);
+    color:#e5e7eb;
+    min-height:100vh;
+}
+
+header{
+    text-align:center;
+    padding:30px 20px;
+}
+
+header h1{
+    font-size:34px;
+}
+
+header p{
+    color:#94a3b8;
+    margin-top:6px;
+}
+
+.container{
+    max-width:1100px;
+    margin:auto;
+    padding:30px;
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(160px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:#020617;
+    border-radius:18px;
+    padding:30px 20px;
+    text-align:center;
+    cursor:pointer;
+    transition:0.4s;
+    box-shadow:0 12px 30px rgba(0,0,0,0.7);
+}
+
+.card:hover{
+    transform:translateY(-10px) scale(1.05);
+}
+
+.card img{
+    width:52px;
+    height:52px;
+    margin-bottom:12px;
+}
+
+.card h3{
+    font-size:17px;
+    letter-spacing:0.4px;
+}
+
+footer{
+    text-align:center;
+    padding:20px;
+    color:#64748b;
+    font-size:14px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Social Media App Hub</h1>
+    <p>Official Apps • Official Logos • Official Colors</p>
+</header>
+
+<div class="container">
+
+    <div class="card" onclick="openApp('https://www.instagram.com')">
+        <img src="https://cdn.simpleicons.org/instagram/E4405F">
+        <h3>Instagram</h3>
+    </div>
+
+    <div class="card" onclick="openApp('https://www.facebook.com')">
+        <img src="https://cdn.simpleicons.org/facebook/1877F2">
+        <h3>Facebook</h3>
+    </div>
+
+    <div class="card" onclick="openApp('https://www.whatsapp.com')">
+        <img src="https://cdn.simpleicons.org/whatsapp/25D366">
+        <h3>WhatsApp</h3>
+    </div>
+
+    <div class="card" onclick="openApp('https://www.snapchat.com')">
+        <img src="https://cdn.simpleicons.org/snapchat/FFFC00">
+        <h3>Snapchat</h3>
+    </div>
+
+    <div class="card" onclick="openApp('https://www.twitter.com')">
+        <img src="https://cdn.simpleicons.org/x/000000">
+        <h3>Twitter (X)</h3>
+    </div>
+
+    <div class="card" onclick="openApp('https://www.youtube.com')">
+        <img src="https://cdn.simpleicons.org/youtube/FF0000">
+        <h3>YouTube</h3>
+    </div>
+
+    <div class="card" onclick="openApp('https://web.telegram.org')">
+        <img src="https://cdn.simpleicons.org/telegram/26A5E4">
+        <h3>Telegram</h3>
+    </div>
+
+    <div class="card" onclick="openApp('https://www.linkedin.com')">
+        <img src="https://cdn.simpleicons.org/linkedin/0A66C2">
+        <h3>LinkedIn</h3>
+    </div>
+
+</div>
+
+<footer>
+    © official abhijeet rathod.
+</footer>
+
+<script>
+function openApp(url){
+    window.open(url,"_blank");
+}
+</script>
+
+</body>
+</html>
